@@ -51,7 +51,7 @@ A second training experiment was also conducted for comparison. The first model 
 
 The web application allows users to upload construction site images and detect PPE objects with bounding boxes and confidence scores.
 
-**Deployed Application** (https://colab.research.google.com/drive/16YBtTmaPjmTkKJ4T4VgLPmMc7XlcKoCI?usp=sharing)
+**Deployed Application** (https://construction-ppe-detection-nkgm42ehtqkzgcwmbbj372.streamlit.app/)
 
 ## 📓 Training Notebook
 
